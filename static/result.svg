@@ -95,19 +95,19 @@
         <g class="group">
             <text text-anchor="start" x="160" y="95" class="sub_title" style="fill:#ffffff;">Score</text>
 
-            <text text-anchor="start" x="250" y="95" class="value" style="fill:#ffffff;">1,597</text>
+            <text text-anchor="start" x="250" y="95" class="value" style="fill:#ffffff;">1,598</text>
         </g>
 
         <g class="group">
             <text text-anchor="start" x="160" y="115" class="sub_title" style="fill:#ffffff;">Solved</text>
 
-            <text text-anchor="start" x="250" y="115" class="value" style="fill:#ffffff;">319</text>
+            <text text-anchor="start" x="250" y="115" class="value" style="fill:#ffffff;">320</text>
         </g>
 
         <g class="group">
             <text text-anchor="start" x="160" y="135" class="sub_title" style="fill:#ffffff;">Rank</text>
 
-            <text text-anchor="start" x="250" y="135" class="value" style="fill:#ffffff;">9,353</text>
+            <text text-anchor="start" x="250" y="135" class="value" style="fill:#ffffff;">9,256</text>
         </g>
 
         </svg>
